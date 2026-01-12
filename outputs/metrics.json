@@ -1,0 +1,28 @@
+{
+  "per_split": [
+    {
+      "split": 0,
+      "random_state": 7270,
+      "recall_fake": 1.0,
+      "roc_auc": 0.5
+    },
+    {
+      "split": 1,
+      "random_state": 860,
+      "recall_fake": 0.0,
+      "roc_auc": 0.5
+    },
+    {
+      "split": 2,
+      "random_state": 5390,
+      "recall_fake": 1.0,
+      "roc_auc": 0.5
+    }
+  ],
+  "aggregated": {
+    "recall_fake_mean": 0.6666666666666666,
+    "recall_fake_std": 0.4714045207910317,
+    "roc_auc_mean": 0.5,
+    "roc_auc_std": 0.0
+  }
+}
